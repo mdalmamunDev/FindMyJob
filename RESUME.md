@@ -6,7 +6,7 @@ Kuril, Dhaka 1229 Â· [mamun.dev.pro@gmail.com](mailto:mamun.dev.pro@gmail.com) Â
 
 ## Summary
 
-Full-Stack Developer with 2.5 years of professional experience building and maintaining 17+ enterprise-level software applications using MERN, Laravel, Vue.js, and related technologies. Experienced in developing AI-powered management systems and RAG-based solutions, with a strong focus on backend architecture, reusable services, and scalable application structure. Optimized project development timelines by up to 50% through improved backend architecture, reusable components, and service-driven development across projects including Warehouse Management and Ride-Sharing platforms. Strong practical experience with SQL/NoSQL databases, Docker, CI/CD, and production deployment on AWS and GoDaddy.
+Full-Stack Developer with 3 years of professional experience building and maintaining 17+ enterprise-level software applications using MERN, Laravel, Vue.js, and related technologies. Experienced in developing AI-powered management systems and RAG-based solutions, with a strong focus on backend architecture, reusable services, and scalable application structure. Optimized project development timelines by up to 50% through improved backend architecture, reusable components, and service-driven development across projects including Warehouse Management and Ride-Sharing platforms. Strong practical experience with SQL/NoSQL databases, Docker, CI/CD, and production deployment on AWS and GoDaddy.
 
 ## Professional Experience
 

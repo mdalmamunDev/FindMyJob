@@ -78,7 +78,7 @@ FindMyJob is a personal job-discovery and matching app for BDJobs and pasted lis
 | `QUEUE_REDIS_URL` | No | `redis://127.0.0.1:6379` | Redis connection used by the BullMQ pasted-job queue. Redis must be reachable before the API starts. |
 | `GEMINI_API_KEY` | Yes | — | Google Gemini API key. Keep it private and backend-only. |
 | `GEMINI_MODEL` | No | `gemini-2.5-flash` | Gemini model used for extraction, matching, and email drafts. |
-| `CV_LINK` | No | Empty | Link to include in generated pasted-job application email drafts. |
+| `CV_LINK` | No | Empty | CV link to include in generated pasted-job application email drafts. Generated emails also include the configured portfolio and GitHub links from the matcher prompt. |
 | `SMTP_HOST` | Required to send | — | SMTP server hostname. |
 | `SMTP_PORT` | No | `587` | SMTP server port. |
 | `SMTP_SECURE` | No | `false` | Set to `true` for implicit TLS (commonly port 465). |
