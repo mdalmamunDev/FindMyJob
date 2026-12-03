@@ -5,12 +5,12 @@
   "description": "BDJobs + Gemini job matcher",
   "type": "module",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "dev:api": "tsx watch src/server.ts",
-    "dev:web": "npm run dev --prefix frontend",
-    "start": "tsx src/server.ts",
-    "build": "tsc --noEmit",
-    "build:web": "npm run build --prefix frontend"
+    "dev": "node init && tsx watch src/server.ts",
+    "dev:api": "node init && tsx watch src/server.ts",
+    "dev:web": "node init && npm run dev --prefix frontend",
+    "start": "node init && tsx src/server.ts",
+    "build": "node init && tsc --noEmit",
+    "build:web": "node init && npm run build --prefix frontend"
   },
   "engines": {
     "node": ">=18"
